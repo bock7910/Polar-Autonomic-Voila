@@ -1,0 +1,11 @@
+pandas
+numpy
+plotly
+ipywidgets
+jupyterlab
+scipy
+neurokit2
+fpdf2
+openpyxl
+anywidget
+voila
